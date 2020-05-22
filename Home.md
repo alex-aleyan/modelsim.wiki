@@ -8,3 +8,10 @@ Order in which ModelSim searched for ```modelsim.ini```:
 1. use ./modelsim.ini
 1. use $(MODEL_TECH)/modelsim.ini;
 1. use $(MODEL_TECH)/../modelsim.ini;
+
+
+
+```
+vivado -mode tcl
+compile_simlib -simulator -directory <path of compiled library results>
+```
