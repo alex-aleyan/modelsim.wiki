@@ -12,6 +12,6 @@ Order in which ModelSim searched for ```modelsim.ini```:
 
 
 ```
-vivado -mode tcl
+MODELSIM="./modelsim.ini" vivado -mode tcl
 compile_simlib -simulator -directory <path of compiled library results>
 ```
