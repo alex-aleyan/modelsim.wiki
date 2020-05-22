@@ -13,5 +13,11 @@ Order in which ModelSim searched for ```modelsim.ini```:
 
 ```
 MODELSIM="./modelsim.ini" vivado -mode tcl
-compile_simlib -simulator -directory <path of compiled library results>
+compile_simlib -simulator modelsim \
+               -simulator_exec_path {/opt/tools/intelFPGA_lite/16.1/modelsim_ase/bin} \
+               -family all \
+               -language all \ 
+               -library all \
+               -dir {/opt/gitrepos/modelsim/examples/altera_libs_example/xilinx_libs} \
+               -verbose 
 ```
