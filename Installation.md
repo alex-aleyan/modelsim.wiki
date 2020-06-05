@@ -1,4 +1,37 @@
 # CentOS7 Installation [Reference](https://gist.github.com/PrieureDeSion/e2c0945cc78006b00d4206846bdb7657)
+## Quick and dirty:
+* Install these libs:
+  ```
+  libc.i686
+  glibc.i686
+  libXext.i686
+  libX11.i686
+  libXau.i686
+  libXdmcp.i686
+  freetype.i686
+  fontconfig.i686
+  libpng.i686
+  libSM.i686
+  expat.i686
+  libXft.i686
+  ncurses-libs.i686
+  libstdc++*
+  libstdc++*686
+  unixODBC-devel*i686
+  ncurses*i686
+  ncurses-libs*i686
+  perl-ZMQ-LibZMQ3
+  libXext*i686
+  alsa-lib*i686
+  libXtst*i686
+  libXft*i686
+  libxml2*i686
+  libedit*i686
+  libX11*i686
+  libXi*i686
+  ```
+* Run the ```ModelSimSetup-19.1.0.670-linux.run```
+* Address the **ModelSim Installation Issues** below:
 
 ## ModelSim Installation issues
 ### Ubuntu 14.xx and above
