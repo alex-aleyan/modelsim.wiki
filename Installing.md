@@ -1,4 +1,4 @@
-# [Reference](https://gist.github.com/PrieureDeSion/e2c0945cc78006b00d4206846bdb7657)
+# CentOS7 Installation [Reference](https://gist.github.com/PrieureDeSion/e2c0945cc78006b00d4206846bdb7657)
 
 ## ModelSim Installation issues
 ### Ubuntu 14.xx and above
