@@ -13,7 +13,7 @@
   * Make this changed to ```<PATH>/mentor/modelsim16.1/vco``` file
     * On page 210, replace ```*) vco="linux_rh60;;"``` with ```*) vco="linux" ;;```.
     * On page 13, replace ```mode=${MTI_VCO_MODE:-""}``` with ```mode=${MTI_VCO_MODE:-"32"}```
-    * On page 50 of vco file, insert ```export LD_LIBRARY_PATH=${dir}/../../lib32/freetype-2.4.12/objs/.libs``` after ```dir=`dirname "$arg0"``` 
+    * On page 50 after ```dir=`dirname "$arg0"```, insert ```export LD_LIBRARY_PATH=${dir}/../../lib32/freetype-2.4.12/objs/.libs```  
   * Compile the 32-bit freetype library:
     * Copy the file: ```cp <SOURCE PATH>/freetype-2.4.12.tar.bz2 <PATH>/mentor/lib32/```
     * Untar the freetype-2.4.12: ```tar -xvf freetype-2.4.12```
