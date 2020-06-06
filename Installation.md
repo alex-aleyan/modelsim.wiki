@@ -35,7 +35,6 @@
   * Make this changed to ```<PATH>/mentor/modelsim16.1/vco``` file
     * On page 210, replace ```*) vco="linux_rh60;;"``` with ```*) vco="linux" ;;```.
     * On page 13, replace ```mode=${MTI_VCO_MODE:-""}``` with ```mode=${MTI_VCO_MODE:-"32"}```
-    * On page 50, insert ```export LD_LIBRARY_PATH=${dir}/../../lib32/freetype-2.4.12/objs/.libs``` after ```dir=`dirname "$arg0"```
   * Compile the 32-bit freetype library:
     * Install 32-bit gcc libs ```yum install glibc-devel.i686```
     * Copy the file: ```cp <SOURCE PATH>/freetype-2.4.12.tar.bz2 <PATH>/mentor/lib32```
@@ -43,6 +42,7 @@
     * Change directory to ```freetype-2.4.12```
     * Compile the libraries: ```./configure --build=i686-pc-linux-gnu "CFLAGS=-m32" "CXXFLAGS=-m32" "LDFLAGS=-m32"```
     * ```make -j8```
+    * On page 50 of vco file, insert ```export LD_LIBRARY_PATH=${dir}/../../lib32/freetype-2.4.12/objs/.libs``` after ```dir=`dirname "$arg0"``` 
 
 
 ## ModelSim Installation issues
