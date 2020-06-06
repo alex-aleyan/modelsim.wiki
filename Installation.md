@@ -1,5 +1,14 @@
 # CentOS7 Installation 
 ## Quick and dirty:
+* Install these 32-bit libraries:
+  * Install 32-bit gcc libs:
+    ```
+    glibc-devel.i686
+    ibX11*i686
+    libXext*i686
+    libXft*i686
+    ncurses-libs*i686
+    ```
 * Run the ```ModelSimSetup-19.1.0.670-linux.run``` to install it to ```<PATH>/mentor/modelsim16.1```
 * Address the **ModelSim Installation Issues** below:
   * Make this changed to ```<PATH>/mentor/modelsim16.1/vco``` file
@@ -7,14 +16,6 @@
     * On page 13, replace ```mode=${MTI_VCO_MODE:-""}``` with ```mode=${MTI_VCO_MODE:-"32"}```
     * On page 50 of vco file, insert ```export LD_LIBRARY_PATH=${dir}/../../lib32/freetype-2.4.12/objs/.libs``` after ```dir=`dirname "$arg0"``` 
   * Compile the 32-bit freetype library:
-    * Install 32-bit gcc libs:
-      ```
-      glibc-devel.i686
-      ibX11*i686
-      libXext*i686
-      libXft*i686
-      ncurses-libs*i686
-      ```
     * Copy the file: ```cp <SOURCE PATH>/freetype-2.4.12.tar.bz2 <PATH>/mentor/lib32```
     * Untar the freetype-2.4.12: ```tar -xvf freetype-2.4.12```
     * Change directory to ```freetype-2.4.12```
