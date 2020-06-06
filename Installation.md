@@ -1,4 +1,4 @@
-# CentOS7 Installation [Reference](https://gist.github.com/PrieureDeSion/e2c0945cc78006b00d4206846bdb7657)
+# CentOS7 Installation 
 ## Quick and dirty:
 * Install these libs:
   ```
@@ -36,7 +36,14 @@
     * On page 210, replace ```*) vco="linux_rh60;;"``` with ```*) vco="linux" ;;```.
     * On page 13, replace ```mode=${MTI_VCO_MODE:-""}``` with ```mode=${MTI_VCO_MODE:-"32"}```
   * Compile the 32-bit freetype library:
-    * Install 32-bit gcc libs ```yum install glibc-devel.i686```
+    * Install 32-bit gcc libs:
+      ```
+      glibc-devel.i686
+      ibX11*i686
+      libXext*i686
+      libXft*i686
+      ncurses-libs*i686
+      ```
     * Copy the file: ```cp <SOURCE PATH>/freetype-2.4.12.tar.bz2 <PATH>/mentor/lib32```
     * Untar the freetype-2.4.12: ```tar -xvf freetype-2.4.12```
     * Change directory to ```freetype-2.4.12```
@@ -45,7 +52,7 @@
     * On page 50 of vco file, insert ```export LD_LIBRARY_PATH=${dir}/../../lib32/freetype-2.4.12/objs/.libs``` after ```dir=`dirname "$arg0"``` 
 
 
-## ModelSim Installation issues
+## ModelSim Installation issues [Using This Reference](https://gist.github.com/PrieureDeSion/e2c0945cc78006b00d4206846bdb7657)
 ### Ubuntu 14.xx and above
 
 Ignore this if you have **not** encountered any issue with the installation and running of ModelSim and Quartus on your system. You are very lucky. (*Just Kidding! You have surely had this issue, only sorted.*)
