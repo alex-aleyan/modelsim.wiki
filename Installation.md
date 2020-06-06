@@ -32,8 +32,9 @@
   ```
 * Run the ```ModelSimSetup-19.1.0.670-linux.run``` to install it to ```<PATH>/mentor/modelsim16.1```
 * Address the **ModelSim Installation Issues** below:
-  * On page 210, replace ```*) vco="linux_rh60;;"``` with ```*) vco="linux" ;;```.
-  * On page 13, replace ```mode=${MTI_VCO_MODE:-""}``` with ```mode=${MTI_VCO_MODE:-"32"}```
+  * Make this changed to ```<PATH>/mentor/modelsim16.1/vco``` file
+    * On page 210, replace ```*) vco="linux_rh60;;"``` with ```*) vco="linux" ;;```.
+    * On page 13, replace ```mode=${MTI_VCO_MODE:-""}``` with ```mode=${MTI_VCO_MODE:-"32"}```
 
 ## ModelSim Installation issues
 ### Ubuntu 14.xx and above
