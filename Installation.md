@@ -10,7 +10,7 @@
   ```
 * Run the ```ModelSimSetup-19.1.0.670-linux.run``` to install it to ```<PATH>/mentor/modelsim16.1```
 * Address the **ModelSim Installation Issues** below:
-  * Make this changed to ```<PATH>/mentor/modelsim16.1/vco``` file
+  * Make this changed to ```<PATH>/mentor/modelsim16.1/vco``` file (**FIXME**: replace with sed commands):
     * On page 210, replace ```*) vco="linux_rh60;;"``` with ```*) vco="linux" ;;```.
     * On page 13, replace ```mode=${MTI_VCO_MODE:-""}``` with ```mode=${MTI_VCO_MODE:-"32"}```
     * On page 50 after ```dir=`dirname "$arg0"```, insert ```export LD_LIBRARY_PATH=${dir}/../../lib32/freetype-2.4.12/objs/.libs```  
