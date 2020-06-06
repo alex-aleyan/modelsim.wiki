@@ -1,35 +1,5 @@
 # CentOS7 Installation 
 ## Quick and dirty:
-* Install these libs:
-  ```
-  libc.i686
-  glibc.i686
-  libXext.i686
-  libX11.i686
-  libXau.i686
-  libXdmcp.i686
-  freetype.i686
-  fontconfig.i686
-  libpng.i686
-  libSM.i686
-  expat.i686
-  libXft.i686
-  ncurses-libs.i686
-  libstdc++*
-  libstdc++*686
-  unixODBC-devel*i686
-  ncurses*i686
-  ncurses-libs*i686
-  perl-ZMQ-LibZMQ3
-  libXext*i686
-  alsa-lib*i686
-  libXtst*i686
-  libXft*i686
-  libxml2*i686
-  libedit*i686
-  libX11*i686
-  libXi*i686
-  ```
 * Run the ```ModelSimSetup-19.1.0.670-linux.run``` to install it to ```<PATH>/mentor/modelsim16.1```
 * Address the **ModelSim Installation Issues** below:
   * Make this changed to ```<PATH>/mentor/modelsim16.1/vco``` file
