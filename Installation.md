@@ -30,8 +30,10 @@
   libX11*i686
   libXi*i686
   ```
-* Run the ```ModelSimSetup-19.1.0.670-linux.run```
+* Run the ```ModelSimSetup-19.1.0.670-linux.run``` to install it to ```<PATH>/mentor/modelsim16.1```
 * Address the **ModelSim Installation Issues** below:
+  * On page 210, replace ```*) vco="linux_rh60;;"``` with ```*) vco="linux" ;;```.
+  * On page 13, replace ```mode=${MTI_VCO_MODE:-""}``` with ```mode=${MTI_VCO_MODE:-"32"}```
 
 ## ModelSim Installation issues
 ### Ubuntu 14.xx and above
@@ -55,7 +57,7 @@ Okay, all of that aside, basically you need to replace this as (`sudo` [is your 
 *)                vco="linux" ;; # This is most likely to be line 212 (initially vco="linux_rh60")
 ```
 Also, change the very first non-commented line to:
-```sh
+```
 mode=${MTI_VCO_MODE:-"32"}
 ```
 This should be adequate for most of you, and running `/opt/modelsim_ase/bin/vsim` will open a plain boring GUI. For that lot, thanks a lot for sticking around! Hope it helped. The others, keep following.
