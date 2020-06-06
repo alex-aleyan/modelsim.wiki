@@ -1,14 +1,13 @@
 # CentOS7 Installation 
 ## Quick and dirty:
 * Install these 32-bit libraries:
-  * Install 32-bit gcc libs:
-    ```
-    glibc-devel.i686
-    ibX11*i686
-    libXext*i686
-    libXft*i686
-    ncurses-libs*i686
-    ```
+  ```
+  glibc-devel.i686
+  ibX11*i686
+  libXext*i686
+  libXft*i686
+  ncurses-libs*i686
+  ```
 * Run the ```ModelSimSetup-19.1.0.670-linux.run``` to install it to ```<PATH>/mentor/modelsim16.1```
 * Address the **ModelSim Installation Issues** below:
   * Make this changed to ```<PATH>/mentor/modelsim16.1/vco``` file
