@@ -3,7 +3,7 @@
 * Install these 32-bit libraries:
   ```
   glibc-devel.i686
-  ibX11*i686
+  libX11*i686
   libXext*i686
   libXft*i686
   ncurses-libs*i686
