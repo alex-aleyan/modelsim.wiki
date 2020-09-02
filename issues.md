@@ -1,0 +1,2 @@
+- SV struct don't play nicely with VHDL records (10.4 version)
+- Does not allow interfaces to generate modprobe inside the generate blocks
