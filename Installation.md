@@ -1,3 +1,40 @@
+# Windows:
+Place the code show below into your startup file (**C:\Users\<USERNAME>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\winrc.bat**):
+```
+@echo off
+
+REM place it at "C:\Users\<USERNAME>\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup\winrc.bat"
+
+rem Modelsim/Aldec and other tools licenses:
+call :setVarToValue LM_LICENSE_FILE "C:\modelsim_dlx64_2020.3\AuthorizationCode_EVAL-<NUM>.txt;<port>@<I.P.>
+
+set path_to_modelsim=c:\intelFPGA\20.1\modelsim_ase\win32aloem
+call :doesFileExist %path_to_modelsim%
+
+set path_to_aldec=c:\Aldec\Active-HDL-11.1-x64\BIN
+call :doesFileExist %path_to_aldec%
+
+setx PATH "%path_to_aldec%;%path_to_modelsim%;%PATH%"
+echo %PATH%
+
+set QUARTUS_VERSION=19.1
+	   
+set QUARTUS_ROOTDIR=c:\intelFPGA\19.1\quartus
+
+set /p MESSAGE=Hit ENTER to finish...
+
+:doesFileExist
+  IF EXIST %~1 ( echo Found %~1 ) ^
+  ELSE ( echo Can NOT find %~1 & pause & cmd /c exit -1073741510)
+  EXIT /B 0
+
+: setVarToValue
+  set thisVar=%~1
+  set thisPath=%~2
+  setx %thisVar% %thisPath%
+  echo %thisVar%%thisPath%
+```
+
 # CentOS7 Installation 
 ## Quick and dirty:
 * Install these 32-bit libraries:
