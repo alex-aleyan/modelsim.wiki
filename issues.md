@@ -1,4 +1,4 @@
-- SV struct don't play nicely with VHDL records (10.4 version)
+- SV struct-s don't play nicely with VHDL record-s (10.4 version) but resolved in **Version 2020.1 Revision 2020.02**
 - Does not allow interfaces to generate modport inside the generate blocks.
     ```
     parameter  TOTAL_SLAVES  = 2;
