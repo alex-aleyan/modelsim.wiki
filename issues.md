@@ -1,16 +1,6 @@
 - SV struct-s don't play nicely with VHDL record-s (10.4 version) but resolved in **Version 2020.1 Revision 2020.02**
 - Does not allow interfaces to generate modport inside the generate blocks.
     ```
-    virtual class BitwiseBusOps #(parameter int VEC_WIDTH=8);
-        static function logic [VEC_WIDTH-1:0] OR (logic [VEC_WIDTH-1:0] array_of_vectors[]);
-            automatic logic [11:0] temp_result = '0;
-            foreach (array_of_vectors[m]) begin //for (int m=0; m< array_of_vectors.size(); m++) begin
-                temp_result = temp_result | array_of_vectors[m]; //DEBUG: $display("temp_result[%0d]=%0h", m, temp_result);
-            end
-            OR = temp_result; //return temp_result;
-        endfunction
-    endclass 
-    
     parameter  TOTAL_SLAVES  = 2;
     localparam TOTAL_MASTERS = 1;
     
@@ -38,7 +28,17 @@
     endgenerate
     ```
     - Solution is to generate a single modport but with :
-    ```
+    ```    
+    virtual class BitwiseBusOps #(parameter int VEC_WIDTH=8);
+        static function logic [VEC_WIDTH-1:0] OR (logic [VEC_WIDTH-1:0] array_of_vectors[]);
+            automatic logic [11:0] temp_result = '0;
+            foreach (array_of_vectors[m]) begin //for (int m=0; m< array_of_vectors.size(); m++) begin
+                temp_result = temp_result | array_of_vectors[m]; //DEBUG: $display("temp_result[%0d]=%0h", m, temp_result);
+            end
+            OR = temp_result; //return temp_result;
+        endfunction
+    endclass 
+    
     parameter  TOTAL_SLAVES  = 2;
     localparam TOTAL_MASTERS = 1;
     
