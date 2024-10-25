@@ -13,4 +13,9 @@ Order in which ModelSim searched for ```modelsim.ini```:
 
 Questa Starter:
 - https://licensing.intel.com
-- ```LM_LICENSE_FILE="/opt/tools/questa/LR-197422_License.dat"```
+- License:
+  - ```LM_LICENSE_FILE="/opt/tools/questa/LR-197422_License.dat"```
+  - ```export LM_LICENSE_FILE```
+- Path:
+  - ```PATH="/opt/tools/questa/questa-24.2.0.40/questa_fse/bin:$PATH"```
+  - ```export PATH```
