@@ -12,8 +12,9 @@ Order in which ModelSim searched for ```modelsim.ini```:
 
 
 Questa Starter:
-- https://licensing.intel.com
-- License:
+- Download: https://www.intel.com/content/www/us/en/software-kit/826872/questa-intel-fpgas-pro-edition-software-version-24-2.html
+- License:https://licensing.intel.com
+- Configure:
   - ```LM_LICENSE_FILE="/opt/tools/questa/LR-197422_License.dat"```
   - ```export LM_LICENSE_FILE```
 - Path:
