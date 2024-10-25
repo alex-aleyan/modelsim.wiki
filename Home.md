@@ -9,3 +9,8 @@ Order in which ModelSim searched for ```modelsim.ini```:
 1. use $(MODEL_TECH)/modelsim.ini;
 1. use $(MODEL_TECH)/../modelsim.ini;
 
+
+
+Questa Starter:
+- https://licensing.intel.com
+- ```LM_LICENSE_FILE="/opt/tools/questa/LR-197422_License.dat"```
